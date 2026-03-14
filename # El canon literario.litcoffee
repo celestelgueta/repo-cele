@@ -1,0 +1,17 @@
+# El canon literario
+
+Por: Celeste Elgueta
+
+Literary canon - The Pudding https://pudding.cool/2023/01/lit-canon/
+
+## Descripción 
+La webstorie literary canon de The Pudding explora qué obras conforman el canon literario y qué características debe tener un texto para ser considerado parte de este. Para responder a estas incógnitas, el proyecto recopila información sobre los libros que más se repiten en cursos universitarios de la década de los noventa en Estados Unidos, pero también los compara con los de las décadas de los ochenta y dos mil. Se comparan los libros presentes en los syllabi —programas de cursos universitarios— con su popularidad en el momento de publicación, los premios ganados y cuán frecuentemente es ranqueado el libro en Goodreads. A partir de estas variables, el análisis busca identificar patrones que expliquen por qué ciertos títulos logran mantenerse dentro de la academia mientras otros, incluso siendo más populares entre los lectores, no alcanzan ese mismo nivel de reconocimiento institucional.
+
+## Opinión y análisis de estructura narrativa
+Me pareció sumamente interesante el tema de estudio, principalmente por la inclusión de citas como la de Porter, donde menciona que los académicos no estudian lo que la gente lee, sino que la gente lee lo que ellos estudian. En especial con casos como Harry Potter y la piedra filosofal, que se escapa de eso, pues el fenómeno comercial es tan grande que es más rápido que el análisis de la academia.
+Sobre la estructura narrativa, me gusta mucho que comienza con una pregunta que es más atractiva que el título e imagen que tenía la webstory en la página principal de The Pudding. Además, la alusión gráfica a un libro junto a las portadas clásicas de las obras presentadas mantiene una línea consistente.
+Sobre cómo avanza la narración, inicia con una premisa interesante, pues plantea una hipótesis que puede sonar arriesgada, pero que finalmente es sostenida por los datos entregados más adelante. Pero antes comienza explicando la metodología de análisis y contrastando los diferentes resultados para cada libro de los top 10 libros más repetidos en syllabi de cada década antes de cerrar con un espacio para explorar los resultados obtenidos de los datos cruzados.
+
+## Transmisión de información 
+La información es entregada de forma porcionada. Primero en la hipótesis, mostrando un poco de la conclusión alcanzada: lo suficiente para construir un tipo de suspenso por la respuesta, pero no tanto como para dejar de leer. Me gustó la presencia de hipervínculos porque, mientras leía, me daba curiosidad profundizar en algunos temas que, por extensión y márgenes de enfoque, no podía abordar la webstory, pero la información estaba súper accesible para hacerlo por mi cuenta. Un ejemplo de esto es el Open Syllabus, la página que almacenaba los programas que analizaron. Entré a verlo porque me pareció curioso que esa base de datos existiera y quise ver cuál era la magnitud de contenidos que poseía. Un elemento importante en la entrega de la información es el uso de elementos visuales. Los gráficos permiten comparar rápidamente la presencia de distintos libros en los programas universitarios y entender patrones que serían abrumantes solo mediante texto. De esta manera, la información no solo se cuenta, sino que también se muestra , facilitando la comprensión de los resultados.
+ 
